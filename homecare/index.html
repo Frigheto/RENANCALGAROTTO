@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Home Care — Seu plano é obrigado a bancar tratamento em casa | Calgarotto Advocacia</title>
+  <meta name="description"
+    content="O Home Care transfere toda a estrutura hospitalar para a sua casa, custeado pelo plano ou pelo Estado. Especialista em Direito da Saúde.">
+  <link rel="icon" type="image/png" href="../assets/logo/logo-icon-navy.png">
+  <link rel="apple-touch-icon" href="../assets/logo/logo-icon-navy.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1493571681937394');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --color-primary-dark: #081A2E;
+      --color-accent-gold: #DBB57B;
+      --color-bg-light: #EEF6FF;
+      --color-card-navy: #345E8F;
+      --color-card-navy-dark: #1A3C63;
+      --color-text-white: #FFFFFF;
+      --color-text-navy: #081A2E;
+      
+      --navy-deep: #081A2E;
+      --gold-a: #DBB57B;
+      --gold-grad: linear-gradient(90deg, #DBB57B 0%, #E6C18A 50%, #DBB57B 100%);
+      --white: #ffffff;
+      --muted: rgba(255, 255, 255, 0.7);
+      --wp-green: #25D366;
+      --font-family-main: 'Inter', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-family-main);
+      background: var(--navy-deep);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ===== HERO ===== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 60px 24px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      overflow: hidden;
+      background: var(--navy-deep);
+    }
+
+    .video-background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      opacity: 0.4;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(8, 26, 46, 0.9) 0%, rgba(8, 26, 46, 0.7) 50%, rgba(8, 26, 46, 0.95) 100%);
+      z-index: 1;
+    }
+
+    .hero-content-wrap {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 1140px;
+      margin-top: 10vh;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-left {
+      text-align: left;
+    }
+
+    .hero-logo {
+      max-width: 240px;
+      margin-bottom: 32px;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      color: var(--white);
+    }
+
+    .hero-title span {
+      color: var(--color-accent-gold);
+    }
+
+    .hero-sub {
+      font-size: clamp(1.1rem, 2vw, 1.25rem);
+      font-weight: 400;
+      margin-bottom: 40px;
+      color: var(--muted);
+      max-width: 600px;
+    }
+
+    .btn-wp {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--wp-green);
+      color: #fff;
+      padding: 16px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+    }
+
+    .btn-wp:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4);
+    }
+
+    .btn-wp svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .hero-right {
+      position: relative;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .hero-right img {
+      max-width: 100%;
+      height: auto;
+      filter: drop-shadow(0 20px 50px rgba(0, 0, 0, 0.5));
+    }
+
+    /* ===== STRIP ===== */
+    .strip {
+      background: var(--color-accent-gold);
+      padding: 15px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+      z-index: 10;
+    }
+
+    .strip-track {
+      display: inline-flex;
+      animation: marquee 30s linear infinite;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .strip-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--color-primary-dark);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 0 40px;
+    }
+
+    .strip-item svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 100px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-tag {
+      color: var(--color-accent-gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--white);
+    }
+
+    .section-title span {
+      color: var(--color-accent-gold);
+    }
+
+    /* Cards Style */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(26, 60, 99, 0.4);
+      border: 1px solid rgba(219, 181, 123, 0.1);
+      padding: 40px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color: rgba(219, 181, 123, 0.4);
+      background: rgba(26, 60, 99, 0.6);
+    }
+
+    .card-icon {
+      width: 60px;
+      height: 60px;
+      background: rgba(219, 181, 123, 0.1);
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      color: var(--color-accent-gold);
+    }
+
+    .card-icon svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      color: var(--color-accent-gold);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* About Section */
+    .about-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-img {
+      position: relative;
+    }
+
+    .about-img img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+    }
+
+    .about-content h2 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 24px;
+    }
+
+    .about-content p {
+      margin-bottom: 20px;
+      color: var(--muted);
+    }
+
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--wp-green);
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+
+    .whatsapp-float svg {
+      width: 35px;
+      height: 35px;
+      fill: currentColor;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-content-wrap {
+        grid-template-columns: 1fr;
+        text-align: center;
+        margin-top: 50px;
+      }
+      .hero-left { text-align: center; }
+      .hero-right { justify-content: center; margin-top: 40px; }
+      .about-wrap { grid-template-columns: 1fr; }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1493571681937394&ev=PageView&noscript=1" /></noscript>
+
+  <svg class="svg-defs" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#DBB57B" />
+        <stop offset="50%" stop-color="#E6C18A" />
+        <stop offset="100%" stop-color="#DBB57B" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- HERO -->
+  <section id="hero">
+    <video class="video-background" autoplay muted loop playsinline>
+      <source src="../5390537_Coll_wavebreak_Retirement_3840x2160.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content-wrap">
+        <div class="hero-left">
+          <img class="hero-logo" src="../assets/logo/logo-vertical-gold.png" alt="Calgarotto Advocacia" />
+          <h1 class="hero-title">Seu plano de saúde é obrigado a <span>bancar tratamento em casa</span></h1>
+          <p class="hero-sub">O Home Care transfere toda a estrutura hospitalar para a sua casa — custeado pelo plano de saúde ou pelo Estado. Seu familiar merece o conforto e a segurança do lar.</p>
+          <a href="https://wa.me/555596779990?text=Olá, Dr. Renan. Gostaria de saber mais sobre o direito ao Home Care." class="btn-wp">
+            <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+            Quero saber se tenho direito
+          </a>
+        </div>
+        <div class="hero-right">
+          <img src="../assets/fotos/dr-renan-bracos-cruzados.png" alt="Dr. Renan Calgarotto" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="strip-track">
+      <span class="strip-item"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Atendimento em todo o RS e SC</span>
+      <span class="strip-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Consulta 100% gratuita</span>
+      <span class="strip-item"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>+200 casos de sucesso</span>
+      <span class="strip-item"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Atendimento em todo o RS e SC</span>
+      <span class="strip-item"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Consulta 100% gratuita</span>
+      <span class="strip-item"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>+200 casos de sucesso</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-wrap">
+        <div class="about-img reveal">
+          <img src="../assets/fotos/dr-renan-trabalhando.png" alt="Dr. Renan trabalhando" />
+        </div>
+        <div class="about-content reveal">
+          <span class="section-tag">Quem vai te atender</span>
+          <h2>Calgarotto <span>Advocacia</span></h2>
+          <p>Escritório especialista em <strong>Direito da Saúde</strong>, com foco em garantir que pacientes e famílias recebam o tratamento que a lei assegura. Atuamos com dedicação exclusiva em casos de Home Care e tratamentos negados.</p>
+          <p>Utilizamos todos os meios jurídicos para garantir o seu direito, com atendimento ágil em todo o Rio Grande do Sul e Santa Catarina.</p>
+          <a href="https://wa.me/555596779990" class="btn-wp">Falar com Especialista</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background: rgba(8, 26, 46, 0.5);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">O que é Home Care</span>
+        <h2 class="section-title">Tratamento hospitalar <span>no conforto do seu lar</span></h2>
+      </div>
+      <div class="grid-3 reveal">
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2zM16 3H8v4h8V3z"/></svg></div>
+          <h3>Enfermagem 24h</h3>
+          <p>Equipe técnica disponível integralmente para os cuidados necessários ao paciente.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 100 10A5 5 0 0012 2zM4 22v-1a8 8 0 0116 0v1"/></svg></div>
+          <h3>Fisioterapia</h3>
+          <p>Reabilitação motora e respiratória realizada por profissionais especializados na sua residência.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></div>
+          <h3>Equipamentos</h3>
+          <p>Fornecimento de oxigênio, camas hospitalares e monitores custeados pelo plano.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="container">
+      <div style="background: linear-gradient(135deg, #1A3C63 0%, #081A2E 100%); padding: 80px 40px; border-radius: 30px; text-align: center; border: 1px solid rgba(219, 181, 123, 0.2);" class="reveal">
+        <h2 style="font-size: 2.5rem; margin-bottom: 24px;">O plano negou o <span>Home Care?</span></h2>
+        <p style="margin-bottom: 40px; color: var(--muted); max-width: 700px; margin-left: auto; margin-right: auto;">Não aceite a negativa sem lutar. A justiça entende que o Home Care é um direito do paciente quando há indicação médica. Entre em contato agora para uma análise gratuita.</p>
+        <a href="https://wa.me/555596779990" class="btn-wp">Falar com o Dr. Renan Agora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding: 40px 0; border-top: 1px solid rgba(255,255,255,0.05); text-align: center;">
+    <div class="container">
+      <p style="font-size: 0.9rem; color: var(--muted);">&copy; 2026 Calgarotto Advocacia — Todos os direitos reservados. OAB/RS.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/555596779990" class="whatsapp-float">
+    <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+  </a>
+
+  <script>
+    // Scroll Reveal Logic
+    const reveals = document.querySelectorAll('.reveal');
+    const windowHeight = window.innerHeight;
+
+    function checkReveal() {
+      reveals.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < windowHeight - 100) {
+          el.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', checkReveal);
+    window.addEventListener('load', checkReveal);
+  </script>
+</body>
+
+</html>

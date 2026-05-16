@@ -1,0 +1,2646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Calgarotto Advocacia — Especialistas em Direito do Paciente</title>
+  <meta name="description"
+    content="Especialistas em Direito do Paciente, Home Care, Negativa de Tratamento e Medicamento, Previdência Social. Atendimento online em todo o Brasil.">
+  <link rel="icon" type="image/png" href="assets/logo/logo-icon-navy.png">
+  <link rel="apple-touch-icon" href="assets/logo/logo-icon-navy.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      /* WordPress Design System Tokens */
+      --color-primary-dark: #081A2E;   /* Deep Navy */
+      --color-accent-gold: #DBB57B;    /* Gold */
+      --color-bg-light: #EEF6FF;       /* Light Blue/Gray */
+      --color-card-navy: #345E8F;      /* Mid Navy for cards */
+      --color-card-navy-dark: #1A3C63; /* Dark Navy for cards */
+      --color-text-white: #FFFFFF;
+      --color-text-navy: #081A2E;
+      
+      /* Mapping legacy variables to new tokens for compatibility */
+      --navy-deep: #081A2E;
+      --navy-dark: #081A2E;
+      --navy-mid: #1A3C63;
+      --navy-light: #345E8F;
+      --gold-a: #DBB57B;
+      --gold-b: #E6C18A;
+      --gold-grad: linear-gradient(90deg, #DBB57B 0%, #E6C18A 50%, #DBB57B 100%);
+      --white: #ffffff;
+      --off-white: #EEF6FF;
+      --muted: rgba(255, 255, 255, 0.7);
+      --card-bg: #345E8F;
+      --card-bg-2: #1A3C63;
+      --wp-green: #25D366;
+      --radius: 8px;
+      
+      /* Spacing Tokens */
+      --spacing-md: 16px;
+      --spacing-lg: 24px;
+      
+      /* Typography */
+      --font-family-main: 'Inter', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-family-main);
+      background: var(--navy-deep);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .svg-defs {
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+    }
+
+    /* ===== HERO ===== */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 60px 24px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      overflow: hidden;
+      background: var(--navy-deep);
+    }
+
+    .video-background {
+      position: absolute !important;
+      top: 0 !important;
+      left: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      z-index: 0 !important;
+      pointer-events: none !important;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(8, 26, 46, 0.98) 0%, rgba(8, 26, 46, 0.8) 50%, rgba(8, 26, 46, 0.4) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    #hero>* {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Logo no topo */
+    .hero-header {
+      position: absolute;
+      top: 40px;
+      left: 0;
+      right: 0;
+      z-index: 20;
+    }
+
+    .hero-logo {
+      display: block;
+      max-width: 280px;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+    }
+
+    /* Container principal do hero */
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+      z-index: 10 !important;
+      padding: 0;
+      max-width: 1300px;
+      margin: 0 auto;
+      width: 100%;
+      flex: 1;
+      min-height: 100vh;
+    }
+
+    /* Lado esquerdo: Texto e botão */
+    .hero-left {
+      flex: 1;
+      max-width: 650px;
+      padding-right: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    /* Lado direito: Foto do advogado */
+    .hero-right {
+      flex: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-right img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 0 30px rgba(0, 0, 0, 0.5));
+    }
+
+    /* CAPA LP banner - OCULTA no novo layout */
+    .hero-capa {
+      display: none;
+    }
+
+    .hero-capa img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    .hero-capa::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(6, 15, 30, 0.4) 0%, rgba(6, 15, 30, 0.2) 40%, rgba(6, 15, 30, 0.85) 100%);
+      pointer-events: none;
+    }
+
+    #hero h2.hero-title,
+    #hero h2.hero-sub {
+      text-shadow: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(6, 15, 30, 0.7);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(219, 181, 123, 0.4);
+      border-radius: 100px;
+      padding: 8px 20px;
+      font-family: 'Sora', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-a);
+      margin-bottom: 24px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(219, 181, 123, 0.2);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold-a);
+      box-shadow: 0 0 8px var(--gold-a);
+      animation: dot-pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes dot-pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(1.3);
+      }
+    }
+
+    .hero-logo {
+      display: block;
+      max-width: 260px;
+      width: 100%;
+      margin-bottom: 32px;
+    }
+
+    #hero h2.hero-title {
+      font-family: var(--font-family-main);
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    #hero h2.hero-sub {
+      font-family: var(--font-family-main);
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.6;
+      margin-bottom: 40px;
+      text-align: left;
+      max-width: 600px;
+    }
+
+    .btn-wp {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: var(--gold-grad);
+      color: var(--navy-dark);
+      font-family: var(--font-family-main);
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 18px 42px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all .3s ease;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      letter-spacing: -0.02em;
+    }
+
+    .btn-wp:hover {
+      background: #333333;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-wp svg {
+      width: 18px;
+      height: 18px;
+      fill: #060f1e;
+      flex-shrink: 0;
+    }
+
+    /* Hero info boxes */
+    .hero-info-boxes {
+      background: linear-gradient(180deg, #0d2540 0%, #081A2E 100%);
+      border-top: 1px solid rgba(219, 181, 123, 0.2);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 40px 24px;
+      gap: 20px;
+      position: relative;
+      z-index: 1;
+      max-width: 100%;
+    }
+
+    .info-box {
+      text-align: center;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .info-box svg {
+      width: 32px;
+      height: 32px;
+      fill: var(--gold-a);
+      margin-bottom: 12px;
+    }
+
+    .info-box-title {
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .info-box-desc {
+      font-family: 'Roboto', sans-serif;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    /* ===== STRIP ===== */
+    .strip {
+      background: linear-gradient(90deg, #0a1f38 0%, #112d4e 50%, #0a1f38 100%);
+      overflow: hidden;
+      padding: 14px 0;
+      border-top: 1px solid rgba(219, 181, 123, 0.2);
+      border-bottom: 1px solid rgba(219, 181, 123, 0.2);
+    }
+
+    .strip-track {
+      display: flex;
+      width: max-content;
+      animation: marquee 30s linear infinite;
+    }
+
+    .strip-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .strip-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 44px;
+      white-space: nowrap;
+      font-family: 'Sora', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold-a);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .strip-item svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--gold-a);
+      flex-shrink: 0;
+    }
+
+    /* ===== 4 ICON BOXES ===== */
+    #diferenciais {
+      padding: 100px 0;
+      background: var(--color-bg-light);
+      position: relative;
+    }
+
+    #diferenciais::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(219, 181, 123, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .boxes-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .icon-box {
+      position: relative;
+      background: var(--navy-deep);
+      border-radius: var(--radius);
+      padding: 40px 24px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      transition: all .3s ease;
+      overflow: hidden;
+    }
+
+    .icon-box:hover {
+      border-color: var(--color-primary-dark);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .icon-box::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(219, 181, 123, 0.5), transparent);
+    }
+
+    .icon-box .ib-icon {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-box .ib-icon svg {
+      width: 100%;
+      height: 100%;
+      fill: url(#goldGrad);
+    }
+
+    .icon-box h3 {
+      font-family: var(--font-family-main);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    /* ===== SECTION HEADING ===== */
+    .section-heading {
+      padding: 100px 0 40px;
+      text-align: center;
+      background: var(--navy-deep);
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-family: var(--font-family-main);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--navy-dark);
+      background: rgba(219, 181, 123, 0.1);
+      border: 1px solid var(--navy-dark);
+      padding: 6px 18px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Roboto Slab', serif;
+      font-size: clamp(1.5rem, 3vw, 2.3rem);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 14px;
+      line-height: 1.25;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-family: var(--font-family-main);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    .section-heading h2 .gold {
+      color: #333333;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* ===== AREAS GRID ===== */
+    #areas {
+      padding: 20px 0 80px;
+      background: var(--color-bg-light);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .area-card {
+      position: relative;
+      background: linear-gradient(135deg, var(--card-bg) 0%, var(--card-bg-2) 100%);
+      border-radius: var(--radius);
+      padding: 40px 24px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      transition: all .3s ease;
+      overflow: hidden;
+    }
+
+    .area-card:hover {
+      border-color: var(--color-primary-dark);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.1);
+    }
+
+    .area-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(219, 181, 123, 0.5), transparent);
+    }
+
+    .area-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 50% 0%, rgba(219, 181, 123, 0.08), transparent 40%);
+      opacity: 0;
+      transition: opacity .4s;
+      pointer-events: none;
+    }
+
+    .area-card:hover {
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5);
+      border-color: rgba(219, 181, 123, 0.45);
+    }
+
+    .area-card:hover::before {
+      opacity: 1;
+    }
+
+    .area-card .ac-icon {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .area-card .ac-icon svg {
+      width: 100%;
+      height: 100%;
+      fill: url(#goldGrad);
+    }
+
+    .area-card h3 {
+      font-family: var(--font-family-main);
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+
+    .area-card p {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.6;
+    }
+
+    .section-cta {
+      text-align: center;
+      margin-top: 44px;
+    }
+
+    /* ===== ABOUT ===== */
+    #sobre {
+      padding: 100px 0;
+      background: var(--navy-deep);
+      color: var(--white);
+    }
+
+    .sobre-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .sobre-texto .section-tag {
+      margin-bottom: 18px;
+    }
+
+    .sobre-texto h2 {
+      font-family: var(--font-family-main);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      margin-bottom: 24px;
+      line-height: 1.2;
+      color: var(--white);
+    }
+
+    .sobre-texto h2 .gold {
+      background: var(--gold-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .sobre-texto .gold-bar {
+      margin: 0 0 26px;
+    }
+
+    .sobre-texto p strong {
+      color: var(--gold-a);
+      font-weight: 700;
+    }
+
+    .sobre-texto p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .foto-wrap {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .foto-wrap img {
+      width: 100%;
+      display: block;
+      border-radius: 16px;
+    }
+
+    .foto-placeholder {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, #1a3a5c, #0d2540);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border: 1px solid rgba(219, 181, 123, 0.2);
+      /* Substitua pela tag <img> quando tiver a foto */
+    }
+
+    /* ===== TESTIMONIALS ===== */
+    #depoimentos {
+      padding: 100px 0;
+      background: var(--color-bg-light);
+      text-align: center;
+    }
+
+    #depoimentos h2 {
+      font-family: var(--font-family-main);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--navy-dark);
+    }
+
+    #depoimentos h2 .gold {
+      background: var(--gold-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    #depoimentos .section-tag {
+      margin-bottom: 16px;
+    }
+
+    #depoimentos .gold-bar {
+      margin: 22px auto 40px;
+    }
+
+    .reviews-wrap {
+      position: relative;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .reviews-viewport {
+      overflow: hidden;
+      padding: 8px 4px;
+    }
+
+    .reviews-track {
+      display: flex;
+      gap: 20px;
+      transition: transform .55s cubic-bezier(.4, .0, .2, 1);
+    }
+
+    .review-card {
+      position: relative;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 40px 30px;
+      text-align: left;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      flex: 0 0 calc((100% - 40px) / 3);
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .review-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(219, 181, 123, 0.5), transparent);
+    }
+
+    .review-card::before {
+      content: '"';
+      position: absolute;
+      top: 12px;
+      right: 18px;
+      font-family: 'Roboto Slab', serif;
+      font-size: 4.5rem;
+      color: rgba(219, 181, 123, 0.15);
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .reviews-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--gold-grad);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+      transition: transform .2s, opacity .2s;
+      z-index: 5;
+    }
+
+    .reviews-nav:hover {
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .reviews-nav:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .reviews-nav svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--navy-dark);
+    }
+
+    .reviews-nav.prev {
+      left: -22px;
+    }
+
+    .reviews-nav.next {
+      right: -22px;
+    }
+
+    .reviews-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 26px;
+    }
+
+    .reviews-dots button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(219, 181, 123, 0.3);
+      cursor: pointer;
+      padding: 0;
+      transition: background .2s, transform .2s;
+    }
+
+    .reviews-dots button.active {
+      background: var(--gold-a);
+      transform: scale(1.3);
+    }
+
+    @media (max-width: 900px) {
+      .review-card {
+        flex: 0 0 calc((100% - 20px) / 2);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .review-card {
+        flex: 0 0 100%;
+      }
+
+      .reviews-nav.prev {
+        left: 4px;
+      }
+
+      .reviews-nav.next {
+        right: 4px;
+      }
+    }
+
+    .review-stars {
+      color: #FFD700;
+      font-size: 1rem;
+      margin-bottom: 14px;
+      letter-spacing: 2px;
+    }
+
+    .review-text {
+      font-size: 1rem;
+      color: var(--navy-dark);
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+
+    .review-author {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold-a);
+    }
+
+    /* ===== COMO FUNCIONA ===== */
+    #como-funciona {
+      padding: 100px 0;
+      background: var(--navy-deep);
+      color: var(--white);
+    }
+
+    #como-funciona .section-intro {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    #como-funciona h2 {
+      font-family: 'Roboto Slab', serif;
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    #como-funciona h2 .gold,
+    #contato h2 .gold {
+      background: var(--gold-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    #como-funciona .section-tag {
+      margin-bottom: 16px;
+    }
+
+    #como-funciona .section-intro p {
+      color: var(--muted);
+    }
+
+    .como-funciona-container {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .como-funciona-left h2 {
+      font-size: clamp(2.5rem, 6vw, 3.8rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 30px;
+    }
+
+    .como-funciona-left p {
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.8);
+      max-width: 400px;
+    }
+
+    .steps-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .step-card {
+      position: relative;
+      background: var(--white);
+      border-radius: 12px;
+      padding: 25px 30px;
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      text-align: left;
+      border-top: 1px solid rgba(219, 181, 123, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      color: var(--navy-dark);
+    }
+
+    .step-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(219, 181, 123, 0.5), transparent);
+    }
+
+    .step-num {
+      width: 60px;
+      height: 60px;
+      background: var(--navy-dark);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-family-main);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--gold-a);
+      flex-shrink: 0;
+    }
+
+    .step-content {
+      flex: 1;
+    }
+
+    .step-card h3 {
+      font-family: var(--font-family-main);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .step-card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ===== CONTACT FORM ===== */
+    #contato {
+      padding: 100px 0;
+      background: var(--color-bg-light);
+    }
+
+    #contato .section-intro {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    #contato h2 {
+      font-family: var(--font-family-main);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--navy-dark);
+    }
+
+    #contato .section-intro p {
+      color: var(--muted);
+    }
+
+    .contact-form-wrapper {
+      max-width: 650px;
+      margin: 0 auto;
+      background: rgba(8, 26, 46, 0.7);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 50px;
+      border-radius: 20px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 16px 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      color: var(--white);
+      font-family: var(--font-family-main);
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: var(--muted);
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: var(--gold-a);
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .contact-form .btn-submit {
+      background: var(--gold-grad);
+      color: var(--navy-dark);
+      font-family: var(--font-family-main);
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background .2s;
+    }
+
+    .contact-form .btn-submit:hover {
+      background: #1da851;
+    }
+
+    @media (max-width: 480px) {
+      .contact-form {
+        gap: 12px;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        padding: 12px 14px;
+        font-size: 0.95rem;
+      }
+
+      .contact-form textarea {
+        min-height: 100px;
+      }
+
+      .contact-form .btn-submit {
+        padding: 14px 20px;
+        font-size: 0.9rem;
+      }
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #173352;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 60px 0 40px;
+      font-family: var(--font-family-main);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px 44px;
+    }
+
+    .footer-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .footer-item svg {
+      width: 18px;
+      height: 18px;
+      fill: var(--gold-a);
+      flex-shrink: 0;
+    }
+
+    .footer-item a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer-item a:hover {
+      color: var(--gold-a);
+    }
+
+    .footer-copy {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    @media (max-width: 480px) {
+      footer {
+        padding: 24px 0 20px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .footer-item {
+        font-size: 0.9rem;
+        gap: 8px;
+      }
+
+      .footer-copy {
+        font-size: 0.75rem;
+        margin-top: 12px;
+        padding-top: 12px;
+      }
+    }
+
+    /* ===== FLOAT WP ===== */
+    .float-wp {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      background: var(--wp-green);
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      text-decoration: none;
+      transition: transform .2s;
+    }
+
+    .float-wp:hover {
+      transform: scale(1.1);
+    }
+
+    .float-wp svg {
+      width: 28px;
+      height: 28px;
+      fill: #fff;
+    }
+
+    /* ===== SCROLL ANIMATIONS ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity .8s ease-out, transform .8s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-stagger>* {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .7s ease-out, transform .7s ease-out;
+    }
+
+    .reveal-stagger.visible>*:nth-child(1) {
+      transition-delay: 0.05s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(2) {
+      transition-delay: 0.15s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(3) {
+      transition-delay: 0.25s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(4) {
+      transition-delay: 0.35s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(5) {
+      transition-delay: 0.45s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(6) {
+      transition-delay: 0.55s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(7) {
+      transition-delay: 0.65s;
+    }
+
+    .reveal-stagger.visible>*:nth-child(8) {
+      transition-delay: 0.75s;
+    }
+
+    .reveal-stagger.visible>* {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Após a animação de reveal, remove o transform para não conflitar com hover */
+    .reveal-stagger.visible>* {
+      transition: opacity .7s ease-out, transform .7s ease-out;
+    }
+
+    .reveal-stagger.done>* {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+
+    .lottie-arrow {
+      width: 80px;
+      height: 80px;
+      margin: 24px auto 0;
+    }
+
+    .lottie-arrow svg path,
+    .lottie-arrow svg g {
+      stroke: var(--gold-a) !important;
+      fill: var(--gold-a) !important;
+    }
+
+    @keyframes pulse-glow {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
+      }
+
+      50% {
+        box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+      }
+    }
+
+    .float-wp {
+      animation: pulse-glow 2.4s ease-out infinite;
+    }
+
+    /* Photo frame with animated gold border */
+    .sobre-foto {
+      position: relative;
+      z-index: 1;
+    }
+
+    .foto-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+      aspect-ratio: 3/4;
+    }
+
+    .foto-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+
+    .foto-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      background: var(--gold-grad);
+      border-radius: 22px;
+      z-index: -1;
+      opacity: 0.5;
+      filter: blur(2px);
+      animation: gold-pulse 4s ease-in-out infinite;
+    }
+
+    @keyframes gold-pulse {
+
+      0%,
+      100% {
+        opacity: 0.35;
+        filter: blur(2px);
+      }
+
+      50% {
+        opacity: 0.65;
+        filter: blur(5px);
+      }
+    }
+
+    .photo-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -16px;
+      background: rgba(8, 26, 46, 0.95);
+      border: 1px solid rgba(219, 181, 123, 0.4);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 16px 20px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+      z-index: 2;
+      animation: float-badge 3.5s ease-in-out infinite;
+    }
+
+    @keyframes float-badge {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    .photo-badge .num {
+      font-family: 'Roboto Slab', serif;
+      font-size: 1.8rem;
+      font-weight: 900;
+      line-height: 1;
+      background: var(--gold-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .photo-badge .lbl {
+      font-size: 0.7rem;
+      color: var(--muted);
+      margin-top: 4px;
+      letter-spacing: 0.05em;
+    }
+
+    .foto-placeholder {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(219, 181, 123, 0.18), transparent 60%),
+        linear-gradient(135deg, #1a3a5c 0%, #0d2540 100%);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: var(--gold-a);
+      font-family: 'Sora', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      border: 1px solid rgba(219, 181, 123, 0.25);
+    }
+
+    .foto-placeholder svg {
+      width: 64px;
+      height: 64px;
+      fill: url(#goldGrad);
+      opacity: 0.7;
+    }
+
+    .foto-placeholder small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+    }
+
+    /* Logo subtle entrance */
+    @keyframes logo-fade-in {
+      from {
+        opacity: 0;
+        transform: translateY(-12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-logo {
+      animation: logo-fade-in 1s ease-out both;
+    }
+
+    @keyframes hero-text-fade {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes hero-logo-fade {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slide-in-left {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes slide-in-right {
+      from {
+        opacity: 0;
+        transform: translateX(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .hero-logo {
+      animation: hero-logo-fade 0.8s ease-out both;
+    }
+
+    #hero h2.hero-title {
+      animation: slide-in-left 1s ease-out 0.2s both;
+    }
+
+    #hero h2.hero-sub {
+      animation: slide-in-left 1s ease-out 0.4s both;
+    }
+
+    #hero .btn-wp {
+      animation: slide-in-left 1s ease-out 0.6s both;
+    }
+
+    .hero-right img {
+      animation: slide-in-right 1s ease-out 0.3s both;
+    }
+
+    /* Icon hover lift on icon-box */
+    .icon-box {
+      transition: box-shadow .3s, border-color .3s;
+      will-change: transform;
+    }
+
+    .icon-box:hover {
+      border-color: rgba(219, 181, 123, 0.4);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .icon-box .ib-icon svg,
+    .area-card .ac-icon svg {
+      transition: transform .35s ease;
+    }
+
+    .icon-box:hover .ib-icon svg,
+    .area-card:hover .ac-icon svg {
+      transform: scale(1.12) rotate(-4deg);
+    }
+
+    /* Step number pulse on hover */
+    .step-card {
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .step-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .step-num {
+      transition: transform .3s ease;
+    }
+
+    .step-card:hover .step-num {
+      transform: scale(1.1);
+    }
+
+    /* Reduce motion */
+    @media (prefers-reduced-motion: reduce) {
+
+      .reveal,
+      .reveal-stagger>* {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .scroll-arrow svg,
+      .float-wp,
+      .hero-logo,
+      #hero h2,
+      #hero .btn-wp {
+        animation: none;
+      }
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .boxes-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      #hero {
+        min-height: 100vh;
+        min-height: 100svh;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .hero-content {
+        flex-direction: column;
+        padding: 60px 0 0;
+        gap: 30px;
+        min-height: calc(100vh - 60px);
+        justify-content: center;
+      }
+
+      .hero-left {
+        max-width: none;
+        flex: 0 1 auto;
+        padding-right: 20px;
+        padding-left: 20px;
+        height: auto;
+      }
+
+      .hero-right {
+        display: none;
+      }
+
+      .hero-right img {
+        display: none;
+      }
+
+      .hero-info-boxes {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 24px;
+      }
+
+      .about {
+        padding: 50px 0;
+      }
+
+      .sobre-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sobre-foto {
+        order: -1;
+      }
+
+      .sobre-texto h2 {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        margin-bottom: 16px;
+      }
+
+      .sobre-texto p {
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about {
+        padding: 50px 0;
+      }
+
+      .area-card h3 {
+        font-size: 0.95rem;
+      }
+
+      .review-card {
+        padding: 20px 16px;
+      }
+
+      .review-card .review-stars {
+        font-size: 0.85rem;
+      }
+
+      .review-card p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+
+      #processo {
+        padding: 50px 0;
+      }
+
+      .step-card {
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 768px) {
+
+      .boxes-grid,
+      .cards-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #hero {
+        padding: 30px 16px 0;
+      }
+
+      #hero h2.hero-title {
+        font-size: 1.4rem;
+        margin-bottom: 16px;
+        line-height: 1.2;
+      }
+
+      #hero h2.hero-sub {
+        font-size: 0.85rem;
+        margin-bottom: 24px;
+      }
+
+      .hero-logo {
+        max-width: 140px;
+        margin-bottom: 30px;
+      }
+
+      .btn-wp {
+        display: block;
+        text-align: center;
+        background: linear-gradient(135deg, #DBB57B 0%, #9B8B5C 100%);
+        width: 100%;
+        justify-content: center;
+        font-size: 0.9rem;
+        padding: 13px 18px;
+        gap: 8px;
+      }
+
+      .btn-wp svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .hero-capa {
+        margin: 22px auto 28px;
+        border-radius: 12px;
+      }
+
+      .hero-capa::before {
+        border-radius: 15px;
+      }
+
+      .section-heading {
+        padding: 40px 0 16px;
+      }
+
+      .section-heading h2 {
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        margin-bottom: 10px;
+      }
+
+      .section-tag {
+        font-size: 0.65rem;
+        padding: 4px 12px;
+        margin-bottom: 12px;
+      }
+
+      .boxes-grid,
+      .cards-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .icon-box {
+        padding: 20px 14px 18px;
+      }
+
+      .icon-box .ib-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 14px;
+      }
+
+      .icon-box h3 {
+        font-size: 0.9rem;
+      }
+
+      .area-card {
+        padding: 18px 12px 16px;
+      }
+
+      .step-card {
+        padding: 18px 12px 16px;
+      }
+
+      .step-num {
+        font-size: 2rem;
+      }
+
+      .step-card h3 {
+        font-size: 0.95rem;
+        margin-bottom: 8px;
+      }
+
+      .step-card p {
+        font-size: 0.85rem;
+      }
+
+      .container {
+        padding: 0 16px;
+      }
+
+      #diferenciais {
+        padding: 40px 0;
+      }
+
+      #sobre {
+        padding: 50px 0;
+      }
+
+      .about {
+        padding: 50px 0;
+      }
+
+      #areas {
+        padding: 50px 0;
+      }
+
+      #reviews {
+        padding: 50px 0;
+      }
+
+      #processo {
+        padding: 50px 0;
+      }
+
+      .float-wp {
+        width: 50px;
+        height: 50px;
+        bottom: 18px;
+        right: 18px;
+      }
+
+      .float-wp svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .strip {
+        padding: 10px 0;
+      }
+
+      .strip-item {
+        padding: 0 20px;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 380px) {
+      #hero {
+        min-height: 35vh;
+        min-height: 35svh;
+        padding: 20px 12px 32px;
+      }
+
+      .hero-logo {
+        max-width: 90vw;
+        margin-bottom: 0px;
+      }
+
+      #hero h2.hero-title {
+        font-size: 1.2rem;
+      }
+
+      #hero h2.hero-sub {
+        font-size: 0.8rem;
+        line-height: 1.5;
+      }
+
+      .btn-wp {
+        font-size: 0.85rem;
+        padding: 11px 14px;
+      }
+
+      .section-heading {
+        padding: 30px 0 12px;
+      }
+
+      .boxes-grid {
+        gap: 8px;
+      }
+
+      .icon-box {
+        padding: 16px 10px 14px;
+      }
+
+      .icon-box .ib-icon {
+        width: 44px;
+        height: 44px;
+        margin-bottom: 10px;
+      }
+
+      .strip-item {
+        padding: 0 12px;
+        font-size: 0.75rem;
+      }
+
+      .container {
+        padding: 0 12px;
+      }
+
+      .sobre-grid {
+        gap: 24px;
+      }
+
+      .review-card {
+        padding: 16px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- SVG Gradient Definition -->
+  <svg class="svg-defs" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#111111" />
+        <stop offset="100%" stop-color="#333333" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <video class="video-background" autoplay muted loop playsinline poster="assets/fotos/dr-renan-fundo-azul.png">
+      <source src="0_Lawyer_s_Office_Law_Office_3840x2160.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+      <div class="container" style="display: flex; align-items: center; justify-content: space-between; width: 100%; height: 100%;">
+        <!-- Lado esquerdo: Texto e botão -->
+        <div class="hero-left reveal">
+          <img class="hero-logo" src="assets/logo/logo-vertical-gold.png" alt="Calgarotto Advocacia" style="margin-bottom: 32px; max-width: 280px;" />
+          
+          <h2 class="hero-title">Seu plano de saúde negou cobertura? Nós lutamos pelo seu direito.</h2>
+          
+          <h2 class="hero-sub">Somos um escritório especialista em Direito da Saúde e Previdenciário. Atuamos com urgência para garantir o seu acesso a tratamentos, cirurgias, medicamentos e benefícios justos. A justiça está do seu lado!</h2>
+          
+          <a href="https://wa.me/555596779990?text=Olá, Dr. Renan. Vi seu site e gostaria de falar sobre um caso de Direito da Saúde/Previdenciário." class="btn-wp">
+            <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+            </svg>
+            Fale agora pelo WhatsApp
+          </a>
+        </div>
+
+        <!-- Lado direito: Foto do advogado -->
+        <div class="hero-right reveal">
+          <img src="assets/fotos/dr-renan-bracos-cruzados.png" alt="Dr. Renan Calgarotto" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Info boxes -->
+    <div class="hero-info-boxes">
+      <div class="info-box">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71L12 2z" />
+        </svg>
+        <div class="info-box-title">Atendimento em<br>todo o Brasil</div>
+      </div>
+
+      <div class="info-box">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19.43 12.98c.04-.32.07-.64.07-.98s-.03-.66-.07-.98l2.11-1.65c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.3-.61-.22l-2.49 1c-.52-.4-1.08-.73-1.69-.98l-.38-2.65C14.46 2.18 14.25 2 14 2h-4c-.25 0-.46.18-.5.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1c-.22-.08-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64l2.11 1.65c-.04.32-.07.65-.07.98s.03.66.07.98l-2.11 1.65c-.19.15-.24.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1c.52.4 1.08.73 1.69.98l.38 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64l-2.11-1.65zM12 15.5c-1.93 0-3.5-1.57-3.5-3.5s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5-1.57 3.5-3.5 3.5z" />
+        </svg>
+        <div class="info-box-title">Soluções<br>personalizadas</div>
+      </div>
+
+      <div class="info-box">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+        </svg>
+        <div class="info-box-title">5 Estrelas<br>Google</div>
+      </div>
+
+      <div class="info-box">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+        </svg>
+        <div class="info-box-title">Atendimento<br>Humanizado</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STRIP ========== -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <!-- set 1 -->
+      <span class="strip-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+        </svg>
+        Atendimento em todo o Brasil
+      </span>
+      <span class="strip-item">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z" />
+        </svg>
+        Solucoes personalizadas
+      </span>
+      <span class="strip-item">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+        </svg>
+        Atendimento Humanizado
+      </span>
+      <!-- set 2 (duplicate for seamless loop) -->
+      <span class="strip-item">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+        </svg>
+        Atendimento em todo o Brasil
+      </span>
+      <span class="strip-item">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z" />
+        </svg>
+        Soluções personalizadas
+      </span>
+      <span class="strip-item">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+        </svg>
+        Atendimento Humanizado
+      </span>
+    </div>
+  </div>
+
+  <!-- ========== 4 ICON BOXES (DIFERENCIAIS) ========== -->
+  <section id="diferenciais">
+    <div class="container">
+      <div class="boxes-grid reveal-stagger">
+
+        <!-- Box 1 -->
+        <div class="icon-box">
+          <div class="ib-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4v-8h16v8zm0-10H4V6h16v2z" />
+            </svg>
+          </div>
+          <h3>Atendimento 100% online</h3>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="icon-box">
+          <div class="ib-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zm-7-9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" />
+            </svg>
+          </div>
+          <h3>Consulta gratuita</h3>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="icon-box">
+          <div class="ib-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4c1.4 0 2.8 1.22 2.8 2.75 0 1.78-1.4 2.75-2.8 2.75S9.2 9.53 9.2 7.75C9.2 6.22 10.6 5 12 5zm0 14c-2 0-3.77-.93-4.93-2.37C8.17 15.43 10.02 15 12 15s3.83.43 4.93 1.63C15.77 18.07 14 19 12 19z" />
+            </svg>
+          </div>
+          <h3>Especialista no paciente</h3>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="icon-box">
+          <div class="ib-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+          </div>
+          <h3>Atende RS e SC</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION HEADING ========== -->
+  <div class="section-heading">
+    <div class="container">
+      <div class="section-tag reveal">Áreas de Atuação</div>
+      <h2 class="reveal">Conheça as <span class="gold" style="color:var(--gold-a)">áreas de atuação</span> do escritório</h2>
+      <p class="reveal">Veja a seguir as principais causas em que atuamos para defender os direitos dos nossos clientes:
+      </p>
+      <div class="gold-bar reveal"></div>
+      <div class="lottie-arrow reveal" id="lottieArrow1" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- ========== 8 AREAS GRID ========== -->
+  <section id="areas">
+    <div class="container">
+      <div class="cards-grid reveal-stagger">
+
+        <!-- Card 1 -->
+        <div class="area-card">
+          <div class="ac-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+            </svg>
+          </div>
+          <h3>Home Care</h3>
+          <p>Obrigação do plano de saúde de custear tratamento domiciliar quando indicado por médico.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="area-card">
+          <div class="ac-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+            </svg>
+          </div>
+          <h3>Negativa de Tratamento</h3>
+          <p>Ação contra recusa de cobertura de terapias, cirurgias e procedimentos pelo plano de saúde.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="area-card">
+          <div class="ac-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M6.5 10h-2v7h2v-7zm6 0h-2v7h2v-7zm8.5 9H2v2h19v-2zm-2.5-9h-2v7h2v-7zM11.5 1L2 6v2h19V6l-9.5-5z" />
+            </svg>
+          </div>
+          <h3>Negativa de Medicamento</h3>
+          <p>Garantia de acesso a medicamentos de alto custo negados pelo plano ou pelo SUS.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="area-card">
+          <div class="ac-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 12H7v-2h8v2zm3-4H7v-2h11v2zm0-4H7V6h11v2z" />
+            </svg>
+          </div>
+          <h3>Isenção de IR</h3>
+          <p>Aposentados com doença grave tem direito a isenção do Imposto de Renda sobre proventos.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="area-card">
+          <div class="ac-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14l-4-4 1.41-1.42L11 13.17l6.59-6.59L19 8l-8 8z" />
+            </svg>
+          </div>
+          <h3>Beneficios Previdenciários</h3>
+          <p>Aposentadoria por Invalidez, Auxílio Doença e BPC-LOAS para quem teve o benefício negado pelo INSS.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="area-card">
+          <div class="ac-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" />
+            </svg>
+          </div>
+          <h3>Reajuste Abusivo de Plano</h3>
+          <p>Impugnação de reajustes ilegais aplicados por operadoras de planos de saúde.</p>
+        </div>
+
+      </div>
+
+      <!-- CTA -->
+      <div class="section-cta reveal">
+        <a href="https://wa.me/555596779990?text=Olá, estava no site e gostaria de tirar uma dúvida!" class="btn-wp">
+          <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+          </svg>
+          Fale agora pelo WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE O ESCRITÓRIO ========== -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+
+        <div class="sobre-texto reveal">
+          <div class="section-tag">Sobre Nós</div>
+          <h2>Sobre o <span class="gold">escritório</span></h2>
+          <div class="gold-bar"></div>
+          <p>Com experiência dedicada ao <strong>Direito da Saúde e Previdenciário</strong>, o <strong>Calgarotto
+              Advocacia</strong> atua como defensor de pacientes e famílias que enfrentam a burocracia em busca de
+            tratamento digno. Transformamos negativas em decisões favoráveis, garantindo acesso a tudo que é necessário
+            para a saúde e qualidade de vida dos nossos clientes.</p>
+          <p>Somos reconhecidos pelo <strong>atendimento humanizado, ético e eficaz</strong>, sempre buscando resolver
+            com urgência cada situação. Atendemos de forma <strong>100% online</strong> em todo o Rio Grande do Sul e
+            Santa Catarina.</p>
+          <a href="https://wa.me/555596779990?text=Olá, gostaria de falar com o advogado!" class="btn-wp">
+            <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+            </svg>
+            Quero falar com o advogado agora
+          </a>
+        </div>
+
+        <div class="sobre-foto reveal">
+          <div class="foto-wrap">
+            <img src="assets/fotos/dr-renan-bracos-cruzados.png" alt="Calgarotto Advocacia — Equipe" />
+          </div>
+          <div class="photo-badge">
+            <div class="num">+200</div>
+            <div class="lbl">casos<br>resolvidos</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEPOIMENTOS ========== -->
+  <section id="depoimentos">
+    <div class="container">
+      <div class="section-tag reveal">Depoimentos</div>
+      <h2 class="reveal">Veja o que <span class="gold">nossos clientes</span> dizem</h2>
+      <div class="gold-bar reveal"></div>
+
+      <div class="reviews-wrap reveal">
+        <button class="reviews-nav prev" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+          </svg>
+        </button>
+
+        <div class="reviews-viewport">
+          <div class="reviews-track">
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Profissional preparado, trabalha com transparência e ética."</p>
+              <span class="review-author">Victor Morais</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Bom atendimento e ótimo resultado."</p>
+              <span class="review-author">Thelson Barros</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Excelente pessoa e profissional. Muito atencioso e tem muito zelo pela sua
+                atuação."</p>
+              <span class="review-author">Vinicius Guimaraes</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Advogado muito atencioso e competente."</p>
+              <span class="review-author">Flavia Polvora</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Advogado excelente!!!"</p>
+              <span class="review-author">Rebeca Brazuna</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Profissional competente, honesto e extremamente atencioso! Recomendo os serviços
+                do Dr. Renan!"</p>
+              <span class="review-author">Alexandre Krum</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Profissional extremamente capacitado e atencioso! Recomendo."</p>
+              <span class="review-author">Pedro Luiz Lobato</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Excelente profissional. Atencioso, competente e de respeito. Indico sem
+                duvidas!!!"</p>
+              <span class="review-author">Vinicius Rubin</span>
+            </div>
+
+          </div>
+        </div>
+
+        <button class="reviews-nav next" aria-label="Proximo">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+          </svg>
+        </button>
+      </div>
+      <div class="reviews-dots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ========== COMO FUNCIONA ========== -->
+  <section id="como-funciona">
+    <div class="container">
+      <div class="como-funciona-container">
+        
+        <div class="como-funciona-left reveal">
+          <div class="section-tag">Como Atendemos</div>
+          <h2>Como funciona nossa atuação?</h2>
+          <p>Veja a seguir, as etapas enumeradas passo a passo:</p>
+          <div class="gold-bar" style="margin-left:0;"></div>
+        </div>
+
+        <div class="steps-grid reveal-stagger">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h3>Entre em contato</h3>
+              <p>Envie sua situação no WhatsApp. Vamos analisar seu caso com atenção e cuidado.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h3>Análise Gratuita</h3>
+              <p>Avaliação dos documentos e diagnóstico para verificar a viabilidade jurídica.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h3>Ação Judicial com Pedido de Liminar</h3>
+              <p>Entramos com processo urgente para garantir o início do tratamento o quanto antes.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h3>Receba o que é seu por direito</h3>
+              <p>Após decisão favorável, você terá acesso imediato aos tratamentos, medicamentos ou benefícios garantidos pela justiça.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULÁRIO ========== -->
+  <section id="contato">
+    <div class="container">
+      <div class="contact-form-wrapper reveal">
+        <div class="section-intro" style="text-align:center; margin-bottom: 30px;">
+          <h2 style="color:var(--white); font-size: 2.8rem; margin-bottom: 15px;">Preencha o formulário</h2>
+          <p style="color:rgba(255,255,255,0.8);">Preencha o formulário abaixo e entraremos em contato o quanto antes:</p>
+        </div>
+        
+        <form class="contact-form" id="leadForm">
+          <input type="text" name="nome" placeholder="Digite seu nome" required />
+          <input type="email" name="email" placeholder="Digite seu E-mail" required />
+          <input type="tel" name="whatsapp" placeholder="Número de Whatsapp" required />
+          <textarea name="mensagem" rows="4" placeholder="Descreva sua situação:"></textarea>
+          <button type="submit" class="btn-submit" style="margin-top:10px;">ENVIAR</button>
+          <p id="leadFeedback" style="display:none;text-align:center;color:var(--gold-a);margin-top:15px;font-size:0.95rem;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+
+        <span class="footer-item">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
+          <a href="mailto:contato@calgarottoadv.com.br">contato@calgarottoadv.com.br</a>
+        </span>
+
+        <span class="footer-item">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+          </svg>
+          <a href="https://instagram.com/calgarottoadv" target="_blank" rel="noopener">@calgarottoadv</a>
+        </span>
+
+        <span class="footer-item">
+          <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+          </svg>
+          <a href="https://wa.me/555596779990" target="_blank" rel="noopener">(55) 9 SEUNUMERO</a>
+        </span>
+
+      </div>
+      <p class="footer-copy">
+        Todos os direitos reservados &copy; 2025 &mdash; Calgarotto Advocacia
+        &nbsp;|&nbsp;
+        <a href="#" style="color:var(--muted);text-decoration:none;">Termos de uso</a>
+        &nbsp;Ι&nbsp;
+        <a href="#" style="color:var(--muted);text-decoration:none;">Politica de Privacidade</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ========== BOTÃO FLUTUANTE WHATSAPP ========== -->
+  <a href="https://wa.me/555596779990?text=Olá, estava no site e gostaria de tirar uma dúvida!" class="float-wp"
+    aria-label="WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+    </svg>
+  </a>
+
+  <!-- ========== SCROLL REVEAL ========== -->
+  <script>
+    (function () {
+      var targets = document.querySelectorAll('.reveal, .reveal-stagger');
+      if (!('IntersectionObserver' in window)) {
+        targets.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            io.unobserve(entry.target);
+            // Após a animação terminar, marca como "done" para liberar o hover
+            if (entry.target.classList.contains('reveal-stagger')) {
+              setTimeout(function () {
+                entry.target.classList.add('done');
+              }, 1000); // tempo da transition mais delay máximo
+            }
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+      targets.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+
+  <!-- ========== REVIEWS SLIDER ========== -->
+  <script>
+    (function () {
+      var track = document.querySelector('.reviews-track');
+      var prev = document.querySelector('.reviews-nav.prev');
+      var next = document.querySelector('.reviews-nav.next');
+      var dots = document.querySelector('.reviews-dots');
+      if (!track || !prev || !next) return;
+
+      var cards = track.querySelectorAll('.review-card');
+      var total = cards.length;
+
+      function visibleCount() {
+        var w = window.innerWidth;
+        if (w <= 600) return 1;
+        if (w <= 900) return 2;
+        return 3;
+      }
+
+      var index = 0;
+
+      function update() {
+        var vc = visibleCount();
+        var maxIndex = Math.max(0, total - vc);
+        if (index > maxIndex) index = maxIndex;
+        var card = cards[0];
+        var style = getComputedStyle(track);
+        var gap = parseFloat(style.gap) || 20;
+        var cardWidth = card.getBoundingClientRect().width + gap;
+        track.style.transform = 'translateX(' + (-index * cardWidth) + 'px)';
+        prev.disabled = index === 0;
+        next.disabled = index >= maxIndex;
+        renderDots(maxIndex);
+      }
+
+      function renderDots(maxIndex) {
+        dots.innerHTML = '';
+        for (var i = 0; i <= maxIndex; i++) {
+          var b = document.createElement('button');
+          b.setAttribute('aria-label', 'Slide ' + (i + 1));
+          if (i === index) b.classList.add('active');
+          (function (i) {
+            b.addEventListener('click', function () { index = i; update(); });
+          })(i);
+          dots.appendChild(b);
+        }
+      }
+
+      prev.addEventListener('click', function () { index--; update(); });
+      next.addEventListener('click', function () { index++; update(); });
+      window.addEventListener('resize', update);
+
+      var autoplay = setInterval(function () {
+        var vc = visibleCount();
+        var maxIndex = Math.max(0, total - vc);
+        index = (index >= maxIndex) ? 0 : index + 1;
+        update();
+      }, 5000);
+
+      track.addEventListener('mouseenter', function () { clearInterval(autoplay); });
+
+      update();
+    })();
+  </script>
+
+  <!-- ========== LOTTIE ANIMATIONS ========== -->
+  <script>
+    (function () {
+      if (typeof lottie === 'undefined') return;
+
+      var arrowAnim = {
+        "v": "5.7.4", "fr": 30, "ip": 0, "op": 60, "w": 120, "h": 120, "nm": "arrow", "ddd": 0, "assets": [],
+        "layers": [{
+          "ddd": 0, "ind": 1, "ty": 4, "nm": "arrow", "sr": 1,
+          "ks": {
+            "o": {
+              "a": 1, "k": [
+                { "t": 0, "s": [40], "i": { "x": [0.4], "y": [1] }, "o": { "x": [0.6], "y": [0] } },
+                { "t": 30, "s": [100], "i": { "x": [0.4], "y": [1] }, "o": { "x": [0.6], "y": [0] } },
+                { "t": 60, "s": [40] }
+              ]
+            },
+            "r": { "a": 0, "k": 0 },
+            "p": {
+              "a": 1, "k": [
+                { "t": 0, "s": [60, 40, 0], "i": { "x": 0.4, "y": 1 }, "o": { "x": 0.6, "y": 0 } },
+                { "t": 30, "s": [60, 70, 0], "i": { "x": 0.4, "y": 1 }, "o": { "x": 0.6, "y": 0 } },
+                { "t": 60, "s": [60, 40, 0] }
+              ]
+            },
+            "a": { "a": 0, "k": [0, 0, 0] },
+            "s": { "a": 0, "k": [100, 100, 100] }
+          },
+          "ao": 0,
+          "shapes": [{
+            "ty": "gr",
+            "it": [
+              {
+                "ind": 0, "ty": "sh", "ks": {
+                  "a": 0, "k": {
+                    "i": [[0, 0], [0, 0], [0, 0]],
+                    "o": [[0, 0], [0, 0], [0, 0]],
+                    "v": [[-25, -15], [0, 15], [25, -15]],
+                    "c": false
+                  }
+                }
+              },
+              { "ty": "st", "c": { "a": 0, "k": [0.859, 0.710, 0.482, 1] }, "o": { "a": 0, "k": 100 }, "w": { "a": 0, "k": 8 }, "lc": 2, "lj": 2 },
+              { "ty": "tr", "p": { "a": 0, "k": [0, 0] }, "a": { "a": 0, "k": [0, 0] }, "s": { "a": 0, "k": [100, 100] }, "r": { "a": 0, "k": 0 }, "o": { "a": 0, "k": 100 } }
+            ]
+          }],
+          "ip": 0, "op": 60, "st": 0, "bm": 0
+        }]
+      };
+
+      ['lottieArrow1', 'lottieArrow2'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        lottie.loadAnimation({
+          container: el,
+          renderer: 'svg',
+          loop: true,
+          autoplay: true,
+          animationData: arrowAnim
+        });
+      });
+    })();
+  </script>
+
+  <!-- ========== FORM -> WHATSAPP ========== -->
+  <script>
+    (function () {
+      var form = document.getElementById('leadForm');
+      if (!form) return;
+
+      var WHATSAPP_NUMBER = '555596779990'; // <- substitua pelo numero real (ex: 5555999040968)
+
+      var feedback = document.getElementById('leadFeedback');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var data = new FormData(form);
+        var nome = (data.get('nome') || '').toString().trim();
+        var email = (data.get('email') || '').toString().trim();
+        var whatsapp = (data.get('whatsapp') || '').toString().trim();
+        var msg = (data.get('mensagem') || '').toString().trim();
+
+        var texto =
+          'Ola, vim pelo site!\n\n' +
+          '*Nome:* ' + nome + '\n' +
+          '*E-mail:* ' + email + '\n' +
+          '*WhatsApp:* ' + whatsapp + '\n\n' +
+          (msg ? '*Mensagem:*\n' + msg : 'Gostaria de tirar uma duvida.');
+
+        var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(texto);
+
+        feedback.style.display = 'block';
+        feedback.textContent = 'Abrindo WhatsApp...';
+        window.open(url, '_blank');
+
+        setTimeout(function () {
+          form.reset();
+          feedback.textContent = 'Mensagem pronta! Conclua o envio no WhatsApp.';
+        }, 800);
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
